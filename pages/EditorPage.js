@@ -22,6 +22,8 @@ export class EditorPage {
     await this.page.waitForTimeout(1000); // Give it a moment to apply formatting
   }
 
+
+  
   // Closes the popup text editor
   async closePopupEditor() {
     await this.page.getByRole('button', { name: 'Close', exact: true }).click();
